@@ -1,16 +1,16 @@
 ---
 title: "Asia Coin (ASIA) Whitepaper"
-version: "3.0 draft"
+version: "3.1 draft"
 date: "December 2026"
 ---
 
 # Asia Coin (ASIA) Whitepaper
 
-Version 3.0 draft, December 2026. Earlier versions are in [`archive/`](archive/) and listed in [CHANGELOG.md](CHANGELOG.md).
+Version 3.1 draft, December 2026. Earlier versions are in [`archive/`](archive/) and listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## 1. Summary
 
-ASIA is a fixed-supply ERC-20 token on Ethereum. It gives holders discounts and a payment option across a small set of trading products: ASIA Perps and UNSTOPPABLE on [AsiaX](https://asiax.live), and the [Fundex Trading](https://fundex.trading) prop-trading platform.
+ASIA is a fixed-supply ERC-20 token on Ethereum. It gives holders discounts and a payment option across a small set of trading products: ASIA Perps and UNSTOPPABLE on [AsiaX](https://asiax.live), the [Fundex Trading](https://fundex.trading) prop-trading platform, and white-label versions of these products sold to other businesses.
 
 Everything in this paper that concerns the token can be checked on-chain. Code and data are public at [github.com/asia-coin](https://github.com/asia-coin).
 
@@ -47,6 +47,8 @@ ASIA has no burn function. Tokens are burned by sending them to an unspendable a
 | --- | --- |
 | Fundex Trading | Accepted as payment for evaluations, with an extra 10% discount. Holding 1,000+ ASIA in the signing wallet gives 10–20% off evaluations |
 | UNSTOPPABLE swap comparison | Holding 1,000+ ASIA reduces the UNSTOPPABLE swap fee by 25–100% |
+| Fundex weekly competition | Since the week ending 14 December 2026, the top 3 traders each week receive an ASIA bonus (100, 50 and 25 ASIA) on top of the free-evaluation prize. AsiaX sends it to the winner's sign-in wallet on Ethereum within 7 days |
+| White-label licences | Businesses that run ASIA Perps, UNSTOPPABLE or Fundex under their own brand get 10% off setup, monthly or licence fees paid in ASIA |
 
 ### Rolling out
 
@@ -57,7 +59,7 @@ ASIA has no burn function. Tokens are burned by sending them to an unspendable a
 
 - Holder governance over fees, new venues and rewards.
 
-Items under "Rolling out" and "Planned" are intentions, not commitments, and may change.
+Items under "Rolling out" and "Planned" are intentions, not commitments, and may change. ASIA is a utility token, not an investment.
 
 ## 5. The products
 
@@ -65,7 +67,9 @@ Items under "Rolling out" and "Planned" are intentions, not commitments, and may
 
 **UNSTOPPABLE** ([swap.asiax.live](https://swap.asiax.live)) compares non-custodial cross-chain swap routes through THORChain, Maya, atomic swaps and instant exchanges, and shows who holds the coins while they are in transit.
 
-**Fundex Trading** is a prop-trading platform run by a separate company. Traders pay for an evaluation on a simulated account and, if they pass, receive a funded account.
+**Fundex Trading** is a prop-trading platform run by a separate company. Traders pay for an evaluation on a simulated account covering 180+ markets, including forex, and if they pass, receive a funded account. A free weekly competition awards evaluations, plus the ASIA bonus above.
+
+**White-label.** All three products are offered to other businesses under their own brand, either hosted by AsiaX or as a source licence. Terms and prices are on [asiax.live/white-label](https://asiax.live/white-label). Fundex white-labels are provided with the partner company that runs Fundex.
 
 ## 6. Distribution
 

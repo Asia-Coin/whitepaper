@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.1 (draft, December 2026)
+- Added the white-label offer: ASIA Perps, UNSTOPPABLE and Fundex under a client's brand, 10% off fees paid in ASIA.
+- Added the weekly ASIA bonus for Fundex competition winners (100 / 50 / 25 ASIA).
+- Fundex now lists 180+ markets, including forex.
+
 ## 3.0 (draft, December 2026)
 - Rewritten around current utility: ASIA Perps, UNSTOPPABLE and Fundex Trading.
 - Added on-chain supply breakdown, contract properties and risks.

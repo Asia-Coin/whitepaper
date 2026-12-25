@@ -1,12 +1,12 @@
 ---
 title: "Asia Coin (ASIA) Whitepaper"
-version: "3.1 draft"
+version: "3.2 draft"
 date: "December 2026"
 ---
 
 # Asia Coin (ASIA) Whitepaper
 
-Version 3.1 draft, December 2026. Earlier versions are in [`archive/`](archive/) and listed in [CHANGELOG.md](CHANGELOG.md).
+Version 3.2 draft, December 2026. Earlier versions are in [`archive/`](archive/) and listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## 1. Summary
 
@@ -46,13 +46,13 @@ ASIA has no burn function. Tokens are burned by sending them to an unspendable a
 | Product | What ASIA does |
 | --- | --- |
 | Fundex Trading | Accepted as payment for evaluations, with an extra 10% discount. Holding 1,000+ ASIA in the signing wallet gives 10–20% off evaluations |
+| ASIA Perps | Holding ASIA in the trading wallet lowers the AsiaX fee: 1,000 ASIA takes 25% off, 10,000 takes 50% off, and 100,000 removes it. ASIA on Ethereum and Arbitrum counts together |
 | UNSTOPPABLE swap comparison | Holding 1,000+ ASIA reduces the UNSTOPPABLE swap fee by 25–100% |
 | Fundex weekly competition | Since the week ending 14 December 2026, the top 3 traders each week receive an ASIA bonus (100, 50 and 25 ASIA) on top of the free-evaluation prize. AsiaX sends it to the winner's sign-in wallet on Ethereum within 7 days |
 | White-label licences | Businesses that run ASIA Perps, UNSTOPPABLE or Fundex under their own brand get 10% off setup, monthly or licence fees paid in ASIA |
 
 ### Rolling out
 
-- Lower ASIA Perps trading fees for holders.
 - Trading and referral rewards paid in ASIA.
 
 ### Planned
@@ -63,7 +63,7 @@ Items under "Rolling out" and "Planned" are intentions, not commitments, and may
 
 ## 5. The products
 
-**ASIA Perps** routes perpetual futures orders to the lowest-cost venue across seven decentralised exchanges: Hyperliquid, Lighter, Aster, Orderly, GMX, Ostium and Pacifica. Users trade from their own wallets; AsiaX does not hold deposits.
+**ASIA Perps** routes perpetual futures orders to the lowest-cost venue across seven decentralised exchanges: Hyperliquid, Lighter, Aster, Orderly, GMX, Ostium and Pacifica. Users trade from their own wallets; AsiaX does not hold deposits. It also lists up to 40 Hyperliquid traders, chosen by fixed rules from public data, with every trade they have open. A user can fill in the same trade, but chooses the size and confirms it; nothing is traded automatically. The list is information, not advice. ASIA Perps is not available to people in the United States.
 
 **UNSTOPPABLE** ([swap.asiax.live](https://swap.asiax.live)) compares non-custodial cross-chain swap routes through THORChain, Maya, atomic swaps and instant exchanges, and shows who holds the coins while they are in transit.
 
